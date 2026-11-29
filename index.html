@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MuseDelas | Mulheres na Ciência</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand-nav"><h1><a href="index.html">MUSE<span>DELAS</span></a></h1><nav aria-label="Navegação principal"><a href="sobre.html">Sobre nós</a></nav></div>
+    <small>CONHEÇA AS MULHERES QUE TRANSFORMARAM A CIÊNCIA</small>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">MUSEU VIRTUAL · ACERVO CIENTÍFICO</span>
+      <h2>Bem-vindo ao MuseDelas</h2>
+      <p>Descubra histórias de mulheres que revolucionaram o conhecimento humano. Explore as salas e conheça suas pesquisas, descobertas e contribuições para a ciência.</p>
+      <div class="stats"><span><strong>06</strong> salas temáticas</span><span><strong>18</strong> cientistas</span></div>
+    </section>
+
+
+    <section id="lobby">
+      <div class="section-heading">
+        <h2>Salas de exposição</h2>
+        <small>Escolha uma sala para entrar</small>
+      </div>
+      <div class="rooms" id="rooms">
+        <!-- Os cartões das salas são criados pelo JavaScript. -->
+      </div>
+    </section>
+
+    <section id="room-view" aria-live="polite">
+      <button class="back-button" id="back-button">← Voltar às salas</button>
+      <div class="room-label" id="room-label"></div>
+      <h2 tabindex="-1" id="room-title"></h2>
+      <p id="room-description"></p>
+      <div class="exhibits" id="exhibits"></div>
+    </section>
+  </main>
+
+  <footer>MuseDelas · Projeto de quatro estudantes do IFSP Caraguatatuba</footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
